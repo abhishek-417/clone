@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: border-box;
+    
+}
+.navbar {
+    color: white;
+    background-color: #0F1111;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav_logo {
+    height: 50px;
+    width: 100px;
+}
+.logo {
+    background-image: url("image/am.png");
+    height: 50px;
+    width: 100px;
+    background-size: cover;
+}
+.border {
+    border: 1 px solid black;
+}
+.border:hover {
+    border: 1.5px solid white;
+}
+.nav_add {
+    align-items: center;
+    
+
+}
+.add-first {
+    margin-left: 20px;
+    color: #cccccc;
+    font-size: 1.2rem;
+}
+.add-sec {
+    margin-left: 5px;
+    font-size: 1rem;
+}
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+.nav-search {
+   background-color: rgba(208, 248, 5, 0.975);
+   height: 50px;
+   width: 550px;
+   border-radius: 4px;
+   justify-content: space-evenly;
+   display: flex;
+}
+.nav-search:hover {
+    border: 2px solid orange;
+}
+.search-select {
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border: none;
+
+
+}
+.search-input {
+   width: 100%;
+   font-size: 1rem;
+   border: none;
+}
+.search-icon {
+    width: 45px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 1.2rem;
+    border-top-right-radius: 3px;
+    border-bottom-left-radius: 3px;
+
+}
+span {
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+.nav_second {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+.hi {
+    font-weight: 700;
+}
+.nav-card i {
+    font-size: 30px;
+}
+.nav-card {
+    font-size: 0.95rem;
+}
+.panel {
+    background-color: #222f3d;
+    display: flex;
+    height: 40px;
+    width: 100%;
+    align-items: center;
+    color: white;
+    justify-content: space-evenly;
+}
+.panel-ops p {
+   display: inline;
+   margin-left: 15px;
+   
+}
+.panel-ops {
+    width: 70%;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+.banner_icon {
+    background-image: url("image/ama.png");
+    height: 300px;
+    width: 100%;
+    background-size: cover ;
+    align-items: flex-end;
+    display: flex;
+    justify-content: center;
+}
+.nav_her  {
+    
+    justify-content: center;
+    font-size: large;
+    display: flex;
+    background-color: rgba(244, 238, 238, 0.853);
+    color: black;
+    height: 35px;
+    width: 100%;
+    margin-bottom: px;
+    font-weight: 40px;
+}
