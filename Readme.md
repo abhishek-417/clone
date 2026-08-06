@@ -1,1 +1,1 @@
-[live app](https://vercel.com/personal-project-88c4/clone)
+[live app](https://clone-psi-steel.vercel.app/)
